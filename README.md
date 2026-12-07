@@ -1,5 +1,16 @@
 # Valkyrie CJK Font Fix
 
+> **Archived — not maintained (2026-12-07).**
+>
+> Upstream is gone: the **Valkyrie** author was **banned on Nexus and has left modding**, so there will be
+> no further Valkyrie releases for this patch to fix. This mod only wraps Valkyrie's own text drawing, so
+> with Valkyrie abandoned there is nothing left to maintain, and it will not be updated for future Darktide
+> patches. The repository is archived (read-only) and the mod has been removed from the author's game.
+>
+> The notes below stay useful for a **successor** mod: the three ingredients — the font fallback chain, a
+> real `options` table for `UIRenderer.draw_text`, and the game's own `loc_class_*_name` keys — apply to any
+> mod that bypasses the game's font pipeline with `Gui.slug_text()`.
+
 A small companion patch for the Darktide mod **[Valkyrie](https://www.nexusmods.com/warhammer40kdarktide/mods/)** that fixes boxed (tofu) characters on Valkyrie's loading-screen business cards.
 
 ## Problem
